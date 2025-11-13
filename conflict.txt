@@ -1,1 +1,3 @@
 name rohit sharma
+rollno=40
+age= 20
